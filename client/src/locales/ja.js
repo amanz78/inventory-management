@@ -7,7 +7,8 @@ export default {
     finance: '財務',
     demandForecast: '需要予測',
     companyName: '触媒コンポーネンツ',
-    subtitle: '在庫管理システム'
+    subtitle: '在庫管理システム',
+    restocking: '補充'
   },
 
   // Dashboard
@@ -185,6 +186,34 @@ export default {
       change: '変化',
       trend: 'トレンド',
       period: '期間'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充',
+    description: '需要予測に基づく在庫補充の最適化',
+    budgetLabel: '利用可能予算',
+    recommendations: '推奨',
+    noRecommendations: '補充不要 - すべての品目が予測需要を満たしています。',
+    totalSpent: '合計支出',
+    remainingBudget: '残予算',
+    itemsToRestock: '補充品目数',
+    placeOrder: '補充注文を発注',
+    orderPlaced: '補充注文が正常に発注されました！',
+    orderFailed: '補充注文の発注に失敗しました。',
+    submittedOrders: '発注済み補充注文',
+    noSubmittedOrders: 'まだ補充注文は発注されていません。',
+    leadTime: 'リードタイム',
+    days: '日',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      demandGap: '需要ギャップ',
+      quantity: '推奨数量',
+      unitCost: '単価',
+      totalCost: '合計コスト',
+      trend: 'トレンド'
     }
   },
 
